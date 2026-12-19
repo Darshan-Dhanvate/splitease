@@ -103,8 +103,8 @@ Open `http://localhost:5173` in your browser.
 - Member removal is intentionally omitted to prevent orphan historical expense references.
 
 ## Screenshots
-- `docs/screenshots/dashboard.png`
-- `docs/screenshots/add-expense.png`
+![SplitEase Dashboard](docs/screenshots/dashboard.png)
+![Add Expense Custom Split Modal](docs/screenshots/add-expense.png)
 
 ## AI Development Experience (Code0 VS Code Extension)
 I used the **Code0 VS Code Extension** during development to assist with scaffolding, validation, debugging, and refactoring. Every suggestion was reviewed, tested, and verified independently before keeping it in the codebase.
